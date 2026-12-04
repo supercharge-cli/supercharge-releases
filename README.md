@@ -20,6 +20,14 @@ Specific version:
 curl -fsSL https://raw.githubusercontent.com/supercharge-cli/supercharge-releases/main/scripts/install.sh | bash -s 1.0.5
 ```
 
+### Arch Linux (AUR)
+
+```bash
+yay -S supercharge-bin
+```
+
+or `paru -S supercharge-bin`.
+
 ### Windows (PowerShell)
 
 Latest stable:
