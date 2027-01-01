@@ -21,7 +21,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, macos-latest]
+        os: [ubuntu-latest, blacksmith-6vcpu-macos-26]
     steps:
       - uses: actions/checkout@v4
       - name: Install test shells (Linux)
@@ -48,19 +48,19 @@ jobs:
       matrix:
         include:
           - name: linux-x86_64
-            os: ubuntu-latest
+            os: blacksmith-4vcpu-ubuntu-2604
             kind: unix
           - name: linux-aarch64
-            os: ubuntu-24.04-arm
+            os: blacksmith-4vcpu-ubuntu-2404-arm
             kind: unix
           - name: macos-aarch64
-            os: macos-latest
+            os: blacksmith-6vcpu-macos-26
             kind: unix
           - name: windows-powershell
-            os: windows-latest
+            os: blacksmith-4vcpu-windows-2025
             kind: pwsh
           - name: windows-cmd
-            os: windows-latest
+            os: blacksmith-4vcpu-windows-2025
             kind: cmd
 
     steps:

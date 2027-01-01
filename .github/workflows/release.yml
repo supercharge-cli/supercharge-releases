@@ -61,31 +61,31 @@ jobs:
             ext: ""
             rg_triple: x86_64-unknown-linux-musl
             runnable: true
-          - os: ubuntu-24.04-arm
+          - os: blacksmith-4vcpu-ubuntu-2404-arm
             target: aarch64-unknown-linux-gnu
             platform: linux-aarch64
             ext: ""
             rg_triple: aarch64-unknown-linux-gnu
             runnable: true
-          - os: macos-latest
+          - os: blacksmith-6vcpu-macos-26
             target: x86_64-apple-darwin
             platform: macos-x86_64
             ext: ""
             rg_triple: x86_64-apple-darwin
             runnable: false
-          - os: macos-latest
+          - os: blacksmith-6vcpu-macos-26
             target: aarch64-apple-darwin
             platform: macos-aarch64
             ext: ""
             rg_triple: aarch64-apple-darwin
             runnable: true
-          - os: windows-latest
+          - os: blacksmith-4vcpu-windows-2025
             target: x86_64-pc-windows-msvc
             platform: windows-x86_64
             ext: .exe
             rg_triple: ""
             runnable: true
-          - os: windows-latest
+          - os: blacksmith-4vcpu-windows-2025
             target: aarch64-pc-windows-msvc
             platform: windows-aarch64
             ext: .exe
